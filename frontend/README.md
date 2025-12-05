@@ -162,6 +162,9 @@ Todo {
 
 Create a `.env` file in the `backend` directory:
 
+```env
+MONGODB_URI="your_mongodb_connection_string_here"
+```
 
 **⚠️ Important:** Never commit `.env` files to version control. The `.gitignore` file is configured to exclude them.
 
