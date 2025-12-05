@@ -162,9 +162,6 @@ Todo {
 
 Create a `.env` file in the `backend` directory:
 
-```env
-MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/database_name
-```
 
 **⚠️ Important:** Never commit `.env` files to version control. The `.gitignore` file is configured to exclude them.
 
